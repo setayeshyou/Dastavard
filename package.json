@@ -1,0 +1,47 @@
+{
+  "name": "dastavard",
+  "private": true,
+  "scripts": {
+    "setup":"node scripts/demo.cjs && prisma db push",
+    "dev": "next dev --webpack -H 127.0.0.1",
+    "build": "next build --webpack",
+    "start": "next start -H 127.0.0.1",
+    "test": "vitest run",
+    "prepare": "prisma generate",
+    "storybook": "storybook dev -p 6006 --host 127.0.0.1 --no-open",
+    "storybook:build": "storybook build -o .local/storybook",
+    "e2e": "node tests/flow.cjs"
+  },
+  "dependencies": {
+    "@prisma/client": "6.19.2",
+    "@radix-ui/react-dialog": "^1",
+    "@radix-ui/react-slot": "^1",
+    "@tailwindcss/postcss": "^4",
+    "class-variance-authority": "^0.7",
+    "embla-carousel-react": "^8",
+    "lucide-react": "^0.562.0",
+    "motion": "^12",
+    "next": "^16.1.0",
+    "next-auth": "beta",
+    "prisma": "6.19.2",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-hook-form": "^7",
+    "recharts": "^3",
+    "tailwindcss": "^4",
+    "zod": "^4",
+    "zustand": "^5"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.55",
+    "@storybook/nextjs-vite": "^11.1.2",
+    "@types/node": "^24",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@vitejs/plugin-react": "^6.4.0",
+    "prettier": "^3.10.3",
+    "storybook": "^11.1.2",
+    "typescript": "^5",
+    "vitest": "^4"
+  }
+}

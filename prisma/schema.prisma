@@ -1,0 +1,18 @@
+generator client {
+ provider = "prisma-client-js"
+}
+datasource db {
+ provider = "sqlite"
+ url = "file:./market.db"
+}
+model Market {
+ id Int @id
+ rev Int @default(0)
+ data String
+}
+model Challenge {
+ phone String @id
+ code String
+ made Float
+ attempts Int @default(0)
+}
